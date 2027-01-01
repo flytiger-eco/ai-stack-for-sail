@@ -1,0 +1,66 @@
+{
+  "version.label": {
+    "message": "当前版本",
+    "description": "The label for version current"
+  },
+  "sidebar.infra.category.Base": {
+    "message": "基础组件",
+    "description": "The label for category 'Base' in sidebar 'infra'"
+  },
+  "sidebar.infra.category.Inference": {
+    "message": "推理",
+    "description": "The label for category 'Inference' in sidebar 'infra'"
+  },
+  "sidebar.blueprints.category.Training": {
+    "message": "训练",
+    "description": "The label for category 'Training' in sidebar 'blueprints'"
+  },
+  "sidebar.blueprints.category.Inference": {
+    "message": "推理",
+    "description": "The label for category 'Inference' in sidebar 'blueprints'"
+  },
+  "sidebar.infra.category.Training": {
+    "message": "训练",
+    "description": "The label for category 'Training' in sidebar 'infra'"
+  },
+  "sidebar.infra.category.Miscellaneous": {
+    "message": "其他",
+    "description": "The label for category 'Miscellaneous' in sidebar 'infra'"
+  },
+  "sidebar.guidance.category.Benchmarking": {
+    "message": "基准测试",
+    "description": "The label for category 'Benchmarking' in sidebar 'guidance'"
+  },
+  "sidebar.guidance.category.Observability": {
+    "message": "可观测性",
+    "description": "The label for category 'Observability' in sidebar 'guidance'"
+  },
+  "sidebar.guidance.category.Container Startup Time": {
+    "message": "容器启动时间",
+    "description": "The label for category 'Container Startup Time' in sidebar 'guidance'"
+  },
+  "sidebar.guidance.category.Networking": {
+    "message": "网络",
+    "description": "The label for category 'Networking' in sidebar 'guidance'"
+  },
+  "sidebar.guidance.category.Dynamic Resource Allocation": {
+    "message": "动态资源分配",
+    "description": "The label for category 'Dynamic Resource Allocation' in sidebar 'guidance'"
+  },
+  "sidebar.guidance.category.Troubleshooting": {
+    "message": "故障排查",
+    "description": "The label for category 'Troubleshooting' in sidebar 'guidance'"
+  },
+  "sidebar.infra.category.Infrastructure": {
+    "message": "基础设施",
+    "description": "The label for category 'Infrastructure' in sidebar 'infra'"
+  },
+  "sidebar.blueprints.category.Blueprints": {
+    "message": "蓝图",
+    "description": "The label for category 'Blueprints' in sidebar 'blueprints'"
+  },
+  "sidebar.guidance.category.Guidance": {
+    "message": "指南",
+    "description": "The label for category 'Guidance' in sidebar 'guidance'"
+  }
+}

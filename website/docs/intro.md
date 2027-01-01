@@ -49,8 +49,9 @@ as an external inference orchestration project. It is documented under
 [RBG and SGLang blueprint](./blueprints/inference/rbg-sglang.md). RBG is not
 part of the `sail-infra-stack` deployment manifest.
 
-## Language roadmap
+## Documentation languages
 
-English is the default and only published language in phase one. A Chinese
-translation, including localized navigation and theme text, is planned for
-phase two after the English content stabilizes.
+English is the default documentation language. Use the language dropdown in
+the navigation bar to switch between English and simplified Chinese from the
+same documentation entry point. Both versions include localized navigation,
+theme text, deployment guides, and operational guidance.

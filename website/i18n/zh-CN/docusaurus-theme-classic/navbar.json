@@ -1,0 +1,22 @@
+{
+  "title": {
+    "message": "AI Stack for SAIL",
+    "description": "The title in the navbar"
+  },
+  "item.label.Infrastructure": {
+    "message": "基础设施",
+    "description": "Navbar item with label Infrastructure"
+  },
+  "item.label.Blueprints": {
+    "message": "蓝图",
+    "description": "Navbar item with label Blueprints"
+  },
+  "item.label.Guidance": {
+    "message": "指南",
+    "description": "Navbar item with label Guidance"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  }
+}

@@ -16,7 +16,17 @@ const config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'zh-CN'],
+    localeConfigs: {
+      en: {
+        label: 'English',
+        htmlLang: 'en-US',
+      },
+      'zh-CN': {
+        label: '简体中文',
+        htmlLang: 'zh-CN',
+      },
+    },
   },
 
   presets: [
@@ -26,8 +36,13 @@ const config = {
       ({
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
-          editUrl:
-            'https://github.com/flytiger-eco/ai-stack-for-sail/blob/main/website/',
+          editUrl: ({locale, docPath}) => {
+            const contentPath =
+              locale === 'zh-CN'
+                ? 'i18n/zh-CN/docusaurus-plugin-content-docs/current'
+                : 'docs';
+            return `https://github.com/flytiger-eco/ai-stack-for-sail/blob/main/website/${contentPath}/${docPath}`;
+          },
         },
         blog: false,
         theme: {
@@ -38,7 +53,12 @@ const config = {
   ],
 
   themes: ['@docusaurus/theme-mermaid'],
-  plugins: [require.resolve('docusaurus-lunr-search')],
+  plugins: [
+    [
+      require.resolve('docusaurus-lunr-search'),
+      {languages: ['en', 'zh']},
+    ],
+  ],
 
   markdown: {
     mermaid: true,
@@ -74,6 +94,10 @@ const config = {
           {
             href: 'https://github.com/flytiger-eco',
             label: 'GitHub',
+            position: 'right',
+          },
+          {
+            type: 'localeDropdown',
             position: 'right',
           },
         ],

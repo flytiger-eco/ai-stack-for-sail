@@ -1,0 +1,34 @@
+{
+  "link.title.Documentation": {
+    "message": "文档",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Community": {
+    "message": "社区",
+    "description": "The title of the footer links column with title=Community in the footer"
+  },
+  "link.item.label.Infrastructure": {
+    "message": "基础设施",
+    "description": "The label of footer link with label=Infrastructure linking to /docs/infra"
+  },
+  "link.item.label.Blueprints": {
+    "message": "蓝图",
+    "description": "The label of footer link with label=Blueprints linking to /docs/blueprints"
+  },
+  "link.item.label.Guidance": {
+    "message": "指南",
+    "description": "The label of footer link with label=Guidance linking to /docs/guidance"
+  },
+  "link.item.label.flytiger-eco": {
+    "message": "flytiger-eco",
+    "description": "The label of footer link with label=flytiger-eco linking to https://github.com/flytiger-eco"
+  },
+  "link.item.label.Project repository": {
+    "message": "项目仓库",
+    "description": "The label of footer link with label=Project repository linking to https://github.com/flytiger-eco/ai-stack-for-sail"
+  },
+  "copyright": {
+    "message": "Copyright © 2027 flytiger-eco。使用 Docusaurus 构建。",
+    "description": "The footer copyright"
+  }
+}
