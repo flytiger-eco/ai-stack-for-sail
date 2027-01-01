@@ -46,7 +46,10 @@ landing pages in `index.md`.
 ## Language policy
 
 English is the default language and the source language for documentation.
-Simplified Chinese is published under `/zh-CN/`.
+The [public documentation entry point](https://flytiger-eco.github.io/ai-stack-for-sail/)
+is the same for both languages. Visitors use the navbar language dropdown to
+switch languages. Docusaurus routes simplified Chinese content through
+`/zh-CN/` after selection.
 
 - Keep English source documents in `docs/`.
 - Keep Chinese documents in

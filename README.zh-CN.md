@@ -13,7 +13,7 @@ AI Stack for SAIL 是 SAIL 基础设施、训练、推理、工作负载蓝图�
 
 ## 文档
 
-阅读已发布的[英文文档](https://flytiger-eco.github.io/ai-stack-for-sail/)或[简体中文文档](https://flytiger-eco.github.io/ai-stack-for-sail/zh-CN/)。
+访问 [AI Stack for SAIL 文档](https://flytiger-eco.github.io/ai-stack-for-sail/)，通过导航栏中的语言下拉框切换英文和简体中文。该地址是中英文文档的唯一公共入口。
 
 在本地运行英文网站：
 

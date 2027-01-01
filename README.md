@@ -19,9 +19,9 @@ repository.
 
 ## Documentation
 
-Read the published documentation in
-[English](https://flytiger-eco.github.io/ai-stack-for-sail/) or
-[simplified Chinese](https://flytiger-eco.github.io/ai-stack-for-sail/zh-CN/).
+Visit the [AI Stack for SAIL documentation](https://flytiger-eco.github.io/ai-stack-for-sail/).
+Use the language dropdown in the navigation bar to switch between English and
+simplified Chinese. This is the single public entry point for both languages.
 
 To run the English website locally:
 

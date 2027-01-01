@@ -51,6 +51,7 @@ part of the `sail-infra-stack` deployment manifest.
 
 ## Documentation languages
 
-English is the default documentation language. Simplified Chinese is available
-from the language selector and under the `/zh-CN/` path. Both versions include
-localized navigation, theme text, deployment guides, and operational guidance.
+English is the default documentation language. Use the language dropdown in
+the navigation bar to switch between English and simplified Chinese from the
+same documentation entry point. Both versions include localized navigation,
+theme text, deployment guides, and operational guidance.
