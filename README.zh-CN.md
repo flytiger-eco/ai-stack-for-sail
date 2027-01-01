@@ -15,7 +15,7 @@ AI Stack for SAIL 是 SAIL 基础设施、训练、推理、工作负载蓝图�
 
 访问 [AI Stack for SAIL 文档](https://flytiger-eco.github.io/ai-stack-for-sail/)，通过导航栏中的语言下拉框切换英文和简体中文。该地址是中英文文档的唯一公共入口。
 
-在本地运行英文网站：
+在本地构建并启动中英文双语网站：
 
 ```sh
 cd website
@@ -23,13 +23,9 @@ npm ci
 npm run start
 ```
 
-在本地运行中文网站：
+打开 Docusaurus 显示的本地入口，通过语言下拉框切换英文和简体中文。该命令会构建两种语言并启动生成的网站，同时提供中英文搜索索引。
 
-```sh
-cd website
-npm ci
-npm run start:zh-CN
-```
+如需在单一语言下进行热更新开发，请使用 `npm run start:en` 或 `npm run start:zh-CN`。
 
 检查翻译一致性并创建生产构建：
 

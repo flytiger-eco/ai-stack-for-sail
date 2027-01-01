@@ -23,7 +23,7 @@ Visit the [AI Stack for SAIL documentation](https://flytiger-eco.github.io/ai-st
 Use the language dropdown in the navigation bar to switch between English and
 simplified Chinese. This is the single public entry point for both languages.
 
-To run the English website locally:
+To build and launch the bilingual website locally:
 
 ```sh
 cd website
@@ -31,13 +31,12 @@ npm ci
 npm run start
 ```
 
-To run the Chinese website locally:
+Open the local entry point shown by Docusaurus and use the language dropdown to
+switch between English and simplified Chinese. This command builds both locales
+and serves the generated website, including localized search indexes.
 
-```sh
-cd website
-npm ci
-npm run start:zh-CN
-```
+For hot-reload development in one language, use `npm run start:en` or
+`npm run start:zh-CN`.
 
 To check translation consistency and create a production build:
 

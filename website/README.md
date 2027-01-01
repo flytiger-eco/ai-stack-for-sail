@@ -7,19 +7,19 @@ SAIL. The site uses Docusaurus and is published to GitHub Pages.
 
 Use Node.js 22 or later.
 
-To run the English website locally:
+To build and launch the bilingual website locally:
 
 ```sh
 npm ci
 npm run start
 ```
 
-To run the Chinese website locally:
+The command builds both locales and serves the generated website. Open the
+local entry point shown by Docusaurus and use the language dropdown to switch
+languages. Localized search indexes are available in this preview.
 
-```sh
-npm ci
-npm run start:zh-CN
-```
+For hot-reload development in one language, use `npm run start:en` or
+`npm run start:zh-CN`.
 
 Check translation consistency and create a production build with:
 

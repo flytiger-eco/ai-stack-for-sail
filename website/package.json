@@ -4,12 +4,13 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "start": "docusaurus start",
+    "start": "npm run build && docusaurus serve",
+    "start:en": "docusaurus start --locale en",
+    "start:zh-CN": "docusaurus start --locale zh-CN",
+    "dev": "docusaurus start",
     "build": "docusaurus build",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
-    "dev": "docusaurus start",
-    "start:zh-CN": "docusaurus start --locale zh-CN",
     "check:i18n": "python3 scripts/check-i18n.py"
   },
   "dependencies": {
