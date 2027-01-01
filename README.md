@@ -1,13 +1,15 @@
 # AI Stack for SAIL
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 AI Stack for SAIL is the community home for SAIL infrastructure, training,
-inference, blueprints, and operational guidance. The documentation
+inference, blueprints, and operational guidance. The bilingual documentation
 website is the primary entry point for the project.
 
 ## Repository layout
 
-- [`website/`](website/) contains the English Docusaurus website and its
-  deployment configuration.
+- [`website/`](website/) contains the English and simplified Chinese
+  Docusaurus website and its deployment configuration.
 - [`infra/`](infra/) contains `sail-infra-stack`, the secondary Go tool that
   packages and validates the SAIL Infra Stack deployment bundle.
 
@@ -17,11 +19,11 @@ repository.
 
 ## Documentation
 
-The published website is available at:
+Read the published documentation in
+[English](https://flytiger-eco.github.io/ai-stack-for-sail/) or
+[simplified Chinese](https://flytiger-eco.github.io/ai-stack-for-sail/zh-CN/).
 
-<https://flytiger-eco.github.io/ai-stack-for-sail/>
-
-To run the website locally:
+To run the English website locally:
 
 ```sh
 cd website
@@ -29,11 +31,20 @@ npm ci
 npm run start
 ```
 
-To create a production build:
+To run the Chinese website locally:
 
 ```sh
 cd website
 npm ci
+npm run start:zh-CN
+```
+
+To check translation consistency and create a production build:
+
+```sh
+cd website
+npm ci
+npm run check:i18n
 npm run build
 ```
 
